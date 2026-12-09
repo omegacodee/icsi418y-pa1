@@ -1,4 +1,3 @@
-# icsi418y-pa1
 # Task List App
 
 A lightweight task manager built with vanilla HTML, CSS, and JavaScript — no frameworks or libraries. Built for ICSI 418Y (Software Engineering) at the University at Albany.
